@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Invitation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <div class="envelope" id="envelope">
+      <div class="card">
+        <p class="card-small">A humble request</p>
+        <p class="card-big">Your generosity is requested, Kayjayohpcs.</p>
+      </div>
+      <div class="pocket"></div>
+      <div class="flap"></div>
+      <p class="click-label">Click here</p>
+    </div>
+
+    <p class="tagline" id="tagline">A Special Invitation Awaits You, @Kayjayohpcs.</p>
+
+    <div class="apply" id="apply">
+      <button class="apply-btn" id="applyBtn">Read the request</button>
+      <div class="loader" id="loader"><div class="bar"></div></div>
+      <p class="status" id="status"></p>
+      <p class="volume-note" id="volumeNote"></p>
+      <div class="choices" id="choices">
+        <button class="yes-btn" id="yesBtn">Yes</button>
+        <button class="no-btn" id="noBtn">No</button>
+      </div>
+    </div>
+  </main>
+
+  <audio id="song" src="song.m4a" preload="auto"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
